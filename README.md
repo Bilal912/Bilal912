@@ -46,11 +46,17 @@ I focus on maintainable APIs, reliable deployments and practical security contro
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/Bilal912/cloud-native-microservices-platform"><img src="./assets/microservices-card.svg" alt="Cloud-Native Microservices Platform" width="55%"></a><br>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bilal912/cloud-native-microservices-platform"><img src="./assets/microservices-card.svg" alt="Cloud-Native Microservices Platform" width="100%"></a><br>
       <strong><a href="https://github.com/Bilal912/cloud-native-microservices-platform">Cloud-Native Microservices Platform</a></strong><br>
       Order and inventory services with idempotent requests, Kubernetes manifests and Prometheus monitoring.<br>
       <a href="https://github.com/Bilal912/cloud-native-microservices-platform/actions">CI runs</a> · Kubernetes · Node.js · Redis
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bilal912/bilal-engineering-portfolio"><img src="./assets/portfolio-card.svg" alt="Engineering Portfolio Website" width="100%"></a><br>
+      <strong><a href="https://github.com/Bilal912/bilal-engineering-portfolio">Engineering Portfolio Website</a></strong><br>
+      Responsive portfolio with a filterable project gallery and automated Pages deployment.<br>
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/">Visit website</a> · <a href="https://github.com/Bilal912/bilal-engineering-portfolio/actions">CI runs</a>
     </td>
   </tr>
 </table>
