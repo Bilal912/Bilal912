@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" role="img" aria-labelledby="title"><title id="title">GCP Private Infrastructure</title>
+<style>
+ @keyframes indicator { 0%,100% { opacity:1 } 50% { opacity:.3 } }
+ .indicator { animation:indicator 1.15s ease-in-out 3; }
+ @media (prefers-reduced-motion: reduce) { .indicator { animation:none; } }
+</style>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141d34"/><stop offset="1" stop-color="#285cb4"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#fff" stroke-opacity=".08" fill="none"/></pattern></defs>
 <rect width="600" height="190" rx="14" fill="url(#bg)"/><rect width="600" height="190" rx="14" fill="url(#grid)"/>
 <path d="M0 0h8v190H0z" fill="#86c8ff"/>
 <g font-family="Arial,Helvetica,sans-serif"><text x="25" y="42" fill="#86c8ff" font-size="14" font-weight="700" letter-spacing="2">CLOUD</text>
 <text x="25" y="88" fill="#fff" font-size="24" font-weight="700">GCP Private Infrastructure</text>
 <text x="25" y="122" fill="#dbe7fa" font-size="15">Terraform · IAP · Cloud NAT</text><rect x="25" y="149" width="57" height="3" rx="1.5" fill="#86c8ff"/></g>
-<g fill="none" stroke="#86c8ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity=".88"><path d="M390 105c-20 0-25-28-6-35 0-25 36-34 50-13 22-20 52-6 54 16 27-1 35 32 10 38H393"/><path d="M421 116v22h-25v16m54-38v38m28-38v22h24v16"/><rect x="387" y="154" width="18" height="12" rx="3"/><rect x="441" y="154" width="18" height="12" rx="3"/><rect x="493" y="154" width="18" height="12" rx="3"/></g></svg>
+<g fill="none" stroke="#86c8ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity=".88"><path d="M390 105c-20 0-25-28-6-35 0-25 36-34 50-13 22-20 52-6 54 16 27-1 35 32 10 38H393"/><path d="M421 116v22h-25v16m54-38v38m28-38v22h24v16"/><rect x="387" y="154" width="18" height="12" rx="3"/><rect x="441" y="154" width="18" height="12" rx="3"/><rect x="493" y="154" width="18" height="12" rx="3"/></g><circle class="indicator" cx="562" cy="26" r="3" fill="#79e5de"/></svg>
