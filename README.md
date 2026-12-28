@@ -45,6 +45,14 @@ I focus on maintainable APIs, reliable deployments and practical security contro
       <a href="https://github.com/Bilal912/gcp-private-infrastructure/actions">Terraform checks</a> · GCP · Terraform
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/Bilal912/cloud-native-microservices-platform"><img src="./assets/microservices-card.svg" alt="Cloud-Native Microservices Platform" width="55%"></a><br>
+      <strong><a href="https://github.com/Bilal912/cloud-native-microservices-platform">Cloud-Native Microservices Platform</a></strong><br>
+      Order and inventory services with idempotent requests, Kubernetes manifests and Prometheus monitoring.<br>
+      <a href="https://github.com/Bilal912/cloud-native-microservices-platform/actions">CI runs</a> · Kubernetes · Node.js · Redis
+    </td>
+  </tr>
 </table>
 
 Each repository includes setup instructions and automated CI checks. The infrastructure examples are available for review and testing.
@@ -56,8 +64,8 @@ Each repository includes setup instructions and automated CI checks. The infrast
 | **Backend** | Node.js · TypeScript · Express · REST APIs · Laravel |
 | **Frontend** | React · Next.js |
 | **Data** | MongoDB · Redis · MySQL |
-| **DevOps** | Linux · Docker · Nginx · PM2 · GitHub Actions |
-| **Cloud** | Google Cloud Platform · AWS · VPS · Terraform |
+| **DevOps** | Linux · Docker · Kubernetes · Nginx · PM2 · GitHub Actions |
+| **Cloud** | Google Cloud Platform · AWS · VPS · Terraform · Prometheus |
 
 ## Engineering focus
 
