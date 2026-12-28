@@ -2,9 +2,11 @@
 
 <img src="./assets/portfolio-header.svg" alt="Bilal Tahir — CTO, Backend, Cloud and DevOps" width="100%">
 
-### Technology leadership · Backend architecture · Cloud infrastructure
+### CTO at ERSTECH · Node.js engineer · Cloud & DevOps
 
-[Featured projects](#featured-projects) &nbsp;·&nbsp; [Technical toolkit](#technical-toolkit) &nbsp;·&nbsp; [How I work](#how-i-work) &nbsp;·&nbsp; [🌐 Portfolio](https://bilal912.github.io/bilal-engineering-portfolio/)
+[🌐 Website](https://bilal912.github.io/bilal-engineering-portfolio/) &nbsp; · &nbsp; [💼 Upwork](https://www.upwork.com/freelancers/~01919e69039b9ae230) &nbsp; · &nbsp; [🟢 Fiverr](https://www.fiverr.com/bilal_tahir786) &nbsp; · &nbsp; [🔗 LinkedIn](https://www.linkedin.com/in/bilal-tahir-78034b179/)
+
+[Project gallery](#project-gallery) · [Public code](#featured-projects) · [Services](#services) · [Skills](#technical-toolkit) · [How I work](#how-i-work)
 
 </div>
 
@@ -12,14 +14,87 @@
 
 I'm **Bilal Tahir**, CTO at ERSTECH in Lahore. I started in Android development, moved into full-stack MERN engineering and project management, and now lead technical delivery for fintech systems.
 
-### Selected professional work
+I work across the application and the infrastructure behind it. If a checkout fails, for example, I follow the request from the browser through Nginx and the API to the database or payment provider.
 
-- ☁️ **Cloud migration** — I migrated 13 virtual machines across two organizations from VPS hosting to Google Cloud and replaced public SSH access with IAP tunnels.
-- 📈 **Koker** — I integrated HTX APIs for market prices, balances, orders, deposits and withdrawals.
-- 🚗 **LiftSplit** — I contributed Android and Node.js code, deployed the server and managed delivery through client handover.
-- 🎯 **FocusMonk** — I worked on backend services and deployment for a cross-platform productivity app.
+### Two projects in detail
+
+> ☁️ **Moving 13 virtual machines to Google Cloud**  
+> I migrated workloads across two organizations from VPS hosting to Compute Engine. I replaced public SSH access with IAP tunnels, used groups to manage access and configured outbound firewall rules.
+
+> 📈 **Connecting Koker to HTX Exchange**  
+> I integrated market prices, wallet balances, deposits and withdrawals. For trading, I worked on both submitting orders and checking their status, so the application could track what happened after a user placed an order.
+
+## Project gallery
+
+Select a cover to read about my role. The gallery includes work at ERSTECH, a VPS deployment and a self-directed microservices project.
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#liftsplit"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/liftsplit.jpg" width="100%" alt="Android booking screens for drivers and riders"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#liftsplit">LiftSplit</a></strong><br>
+      <em>Ride sharing</em><br><br>
+      Built Android and backend features, deployed the server and coordinated the release.
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#wise1ne"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/wise1ne.jpg" width="100%" alt="Web dashboard for scheduling and HR management"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#wise1ne">Wise1ne</a></strong><br>
+      <em>Workforce management</em><br><br>
+      Contributed to web and mobile workflows for staff scheduling, attendance and leave.
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#salharo"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/salharo.jpg" width="100%" alt="Multilingual storefront and shopping screens"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#salharo">Salharo</a></strong><br>
+      <em>E-commerce</em><br><br>
+      Supported the backend and AWS deployment for a multilingual shop with Stripe and ShipBob.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#aconomy"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/aconomy.jpg" width="100%" alt="Dark trading platform dashboard"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#aconomy">Aconomy</a></strong><br>
+      <em>Exchange and wallets</em><br><br>
+      Worked on backend services and deployments for web and mobile wallets and trading.
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#bccoin"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/bccoin.jpg" width="100%" alt="Staking and wallet dashboard"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#bccoin">BCCoin</a></strong><br>
+      <em>Staking and cards</em><br><br>
+      Supported backend and server operations for staking, wallets and payment cards.
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#card-access"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/card-access.jpg" width="100%" alt="Customer card dashboard and transactions"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#card-access">Card Access</a></strong><br>
+      <em>Card management</em><br><br>
+      Contributed to the backend for customer cards and administrative reconciliation.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#focusmonk"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/focusmonk.jpg" width="100%" alt="Focus sessions across desktop and mobile"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#focusmonk">FocusMonk</a></strong><br>
+      <em>Productivity</em><br><br>
+      Worked on the backend and deployment for focus sessions and distraction blocking.
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#debian"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/debian.jpg" width="100%" alt="MERN deployment on a Debian VPS"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#debian">MERN on Debian</a></strong><br>
+      <em>VPS deployment</em><br><br>
+      Separated the frontend and API with PM2, routed requests with Nginx and enabled HTTPS.
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://bilal912.github.io/bilal-engineering-portfolio/#microservices"><img src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/work/microservices.jpg" width="100%" alt="Order, inventory and monitoring service architecture"></a><br>
+      <strong><a href="https://bilal912.github.io/bilal-engineering-portfolio/#microservices">Cloud-native services</a></strong><br>
+      <em>Self-directed project</em><br><br>
+      Built an independent demo with atomic stock reservations, rate limiting and health probes.
+    </td>
+  </tr>
+</table>
 
 ## Featured projects
+
+These public repositories demonstrate techniques I use in backend development and operations. The client applications above have separate codebases.
+
 
 <table>
   <tr>
@@ -68,6 +143,17 @@ I'm **Bilal Tahir**, CTO at ERSTECH in Lahore. I started in Android development,
 
 Each repository includes setup instructions and automated CI checks. The infrastructure examples are available for review and testing.
 
+## Services
+
+| Service | What I can help you with |
+|---|---|
+| 🖥️ [Linux VPS deployment](https://www.fiverr.com/bilal_tahir786/deploy-your-node-js-app-on-a-linux-vps-with-nginx-and-pm2) | Get a Node.js app online with PM2, Nginx, a domain and HTTPS. |
+| ⚙️ [Node.js REST APIs](https://www.fiverr.com/bilal_tahir786/develop-a-node-js-rest-api-with-express-and-mongodb) | Build validated endpoints with Express, MongoDB and setup instructions. |
+| 🐛 [MERN bug fixes](https://www.fiverr.com/bilal_tahir786/fix-bugs-in-your-react-node-js-or-mern-application) | Reproduce a React or Node.js issue, fix the cause and document how to verify it. |
+| ☁️ [Google Cloud deployment](https://www.fiverr.com/bilal_tahir786/deploy-your-application-on-google-cloud-platform) | Run an application on Compute Engine with Nginx, HTTPS and handover notes. |
+
+For a larger engagement, [send me a brief on Upwork](https://www.upwork.com/freelancers/~01919e69039b9ae230) with your current stack, the problem and your target date.
+
 ## Technical toolkit
 
 | Practice | Technologies |
@@ -90,9 +176,20 @@ Each repository includes setup instructions and automated CI checks. The infrast
 | 🚀 | **Deploy** | Configure Nginx and PM2, check service health and document rollback steps. |
 | 🤝 | **Lead** | Review code, track work in Trello and help developers resolve blockers. |
 
-## Explore and connect
+## Career at ERSTECH
 
-Explore the project repositories for source code and setup guides. For technical questions, open an issue in the relevant repository.
+| Period | Role | Focus |
+|---|---|---|
+| Aug 2024 – present | Chief Technology Officer | Fintech architecture, cloud operations and technical delivery |
+| Dec 2023 – Aug 2024 | Project Manager | Coordinated four to five developers and managed LiftSplit delivery |
+| Feb 2022 – Nov 2023 | MERN Stack Developer | Built Express APIs, tested React integrations and deployed applications |
+| Nov 2019 – Feb 2022 | Intern → Android Developer | Joined full-time in February 2020 and started backend work in 2021 |
+
+🎓 **BS Computer Science** · University of Gujrat, Lahore Campus · 2016–2020
+
+## Let's connect
+
+[Discuss a project](https://bilal912.github.io/bilal-engineering-portfolio/#contact) · [Connect on LinkedIn](https://www.linkedin.com/in/bilal-tahir-78034b179/) · [Browse my services](https://bilal912.github.io/bilal-engineering-portfolio/#services)
 
 ---
 
