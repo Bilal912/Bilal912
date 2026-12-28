@@ -4,15 +4,20 @@
 
 ### Technology leadership · Backend architecture · Cloud infrastructure
 
-[Featured projects](#featured-projects) &nbsp;·&nbsp; [Technical toolkit](#technical-toolkit) &nbsp;·&nbsp; [Engineering focus](#engineering-focus)
+[Featured projects](#featured-projects) &nbsp;·&nbsp; [Technical toolkit](#technical-toolkit) &nbsp;·&nbsp; [How I work](#how-i-work) &nbsp;·&nbsp; [🌐 Portfolio](https://bilal912.github.io/bilal-engineering-portfolio/)
 
 </div>
 
 ## About me
 
-I'm **Bilal Tahir**, a CTO and hands-on backend engineer. I build Node.js applications, manage Linux and cloud infrastructure, and guide engineering teams through design, delivery and code review.
+I'm **Bilal Tahir**, CTO at ERSTECH in Lahore. I started in Android development, moved into full-stack MERN engineering and project management, and now lead technical delivery for fintech systems.
 
-I focus on maintainable APIs, reliable deployments and practical security controls.
+### Selected professional work
+
+- ☁️ **Cloud migration** — I migrated 13 virtual machines across two organizations from VPS hosting to Google Cloud and replaced public SSH access with IAP tunnels.
+- 📈 **Koker** — I integrated HTX APIs for market prices, balances, orders, deposits and withdrawals.
+- 🚗 **LiftSplit** — I contributed Android and Node.js code, deployed the server and managed delivery through client handover.
+- 🎯 **FocusMonk** — I worked on backend services and deployment for a cross-platform productivity app.
 
 ## Featured projects
 
@@ -67,18 +72,23 @@ Each repository includes setup instructions and automated CI checks. The infrast
 
 | Practice | Technologies |
 |---|---|
-| **Backend** | Node.js · TypeScript · Express · REST APIs · Laravel |
-| **Frontend** | React · Next.js |
+| **Backend** | Node.js · TypeScript · Express · REST APIs · PHP · Laravel · Postman |
+| **Web & mobile** | JavaScript · React · Next.js · Android · Java · Google Play Console |
 | **Data** | MongoDB · Redis · MySQL |
-| **DevOps** | Linux · Docker · Kubernetes · Nginx · PM2 · GitHub Actions |
-| **Cloud** | Google Cloud Platform · AWS · VPS · Terraform · Prometheus |
+| **DevOps** | Linux · Git · Docker · Kubernetes · Nginx · PM2 · GitHub Actions |
+| **Cloud** | Google Cloud · Compute Engine · AWS · VPS · Terraform · Prometheus |
+| **Security** | IAP · VPC firewall rules · Cloudflare · HTTPS · Certbot · KMS integration |
+| **Delivery** | Architecture reviews · Team coordination · Trello · Release planning |
 
-## Engineering focus
+## How I work
 
-- **Architecture** — Design clear API boundaries and maintainable services.
-- **Delivery** — Build repeatable deployment workflows with health checks and rollback procedures.
-- **Infrastructure** — Configure private networks, access controls and monitoring.
-- **Leadership** — Review code, guide technical decisions and support engineering teams.
+| | Practice | What I do |
+|:---:|---|---|
+| 🧭 | **Plan** | Map the user journey, define API contracts and agree on delivery milestones. |
+| 🛠️ | **Build** | Connect the frontend, backend and database, then test integrations with Postman. |
+| 🔐 | **Secure** | Restrict infrastructure access, review firewall rules and configure HTTPS. |
+| 🚀 | **Deploy** | Configure Nginx and PM2, check service health and document rollback steps. |
+| 🤝 | **Lead** | Review code, track work in Trello and help developers resolve blockers. |
 
 ## Explore and connect
 
