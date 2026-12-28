@@ -1,35 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
-  <title id="title">Bilal Tahir — Backend, Cloud and DevOps</title>
-  <desc id="desc">A dark navy banner with a violet accent and a connected infrastructure illustration.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#111827"/>
-      <stop offset="1" stop-color="#252044"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#5eead4"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".055"/>
-    </pattern>
-  </defs>
-  <rect width="1000" height="270" rx="18" fill="url(#bg)"/>
-  <rect width="1000" height="270" rx="18" fill="url(#grid)"/>
-  <rect x="44" y="42" width="44" height="4" rx="2" fill="url(#accent)"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="44" y="76" fill="#c4b5fd" font-size="15" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text>
-    <text x="42" y="143" fill="#ffffff" font-size="55" font-weight="700">Bilal Tahir</text>
-    <text x="45" y="184" fill="#e2e8f0" font-size="23">CTO · Backend Engineer · DevOps</text>
-    <text x="45" y="222" fill="#a5b4c9" font-size="17">Applications, cloud infrastructure &amp; reliable delivery</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" role="img" aria-labelledby="title desc">
+<title id="title">Bilal Tahir — Technology Portfolio</title>
+<desc id="desc">A midnight blue engineering portfolio banner with an illustrated cloud infrastructure stack.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182e"/><stop offset=".55" stop-color="#202348"/><stop offset="1" stop-color="#14384b"/></linearGradient>
+  <linearGradient id="glow" x2="1" y2="0"><stop stop-color="#ae8aff"/><stop offset=".55" stop-color="#62b7ff"/><stop offset="1" stop-color="#56e5cf"/></linearGradient>
+  <linearGradient id="face" x2="1" y2="1"><stop stop-color="#55539d"/><stop offset="1" stop-color="#26375f"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b9d7ff" stroke-opacity=".085"/></pattern>
+  <radialGradient id="halo"><stop stop-color="#647af5" stop-opacity=".42"/><stop offset="1" stop-color="#647af5" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1100" height="320" rx="20" fill="url(#bg)"/>
+<rect width="1100" height="320" rx="20" fill="url(#grid)"/>
+<ellipse cx="865" cy="155" rx="230" ry="155" fill="url(#halo)"/>
+<path d="M0 294H540l130-76h430" fill="none" stroke="#95bcff" stroke-opacity=".16"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <rect x="42" y="35" width="238" height="30" rx="15" fill="#ffffff" fill-opacity=".08" stroke="#aaa6ff" stroke-opacity=".42"/>
+  <circle cx="59" cy="50" r="4" fill="#66e5d0"/>
+  <text x="72" y="55" fill="#d9ddff" font-size="13" font-weight="700" letter-spacing="1.7">ENGINEERING PORTFOLIO</text>
+  <text x="40" y="135" fill="#ffffff" font-size="62" font-weight="700" letter-spacing="-2">Bilal Tahir</text>
+  <text x="44" y="174" fill="#c8d5f1" font-size="24" font-weight="600">CTO · Backend · Cloud &amp; DevOps</text>
+  <rect x="44" y="198" width="74" height="4" rx="2" fill="url(#glow)"/>
+  <text x="44" y="235" fill="#b5c5df" font-size="18">Building reliable applications and infrastructure.</text>
+  <text x="44" y="281" fill="#91a8d0" font-size="13" letter-spacing="2">NODE.JS  /  MERN  /  GCP  /  LINUX</text>
+</g>
+<g stroke-linejoin="round">
+  <g fill="none" stroke="#68e5d1" stroke-width="1.5" opacity=".8">
+    <path d="M720 252l-43 25h-50m304-25 52 29h70m-182-5v26"/>
+    <circle cx="626" cy="277" r="4" fill="#68e5d1"/><circle cx="1055" cy="281" r="4" fill="#68e5d1"/>
   </g>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M754 81l-62 54 62 54m105-108 62 54-62 54" stroke="#a78bfa" stroke-width="3" opacity=".8"/>
-    <path d="M806 58l52 30v60l-52 30-52-30V88z" fill="#312e59" stroke="#c4b5fd" stroke-width="2"/>
-    <path d="M754 88l52 30 52-30m-52 30v60" stroke="#c4b5fd" stroke-width="2"/>
-    <path d="M806 178v30m-52-60-45 26m149-26 44 26" stroke="#5eead4" stroke-width="2"/>
-    <rect x="789" y="208" width="34" height="22" rx="5" fill="#173c45" stroke="#5eead4" stroke-width="2"/>
-    <rect x="675" y="166" width="34" height="22" rx="5" fill="#173c45" stroke="#5eead4" stroke-width="2"/>
-    <rect x="902" y="166" width="34" height="22" rx="5" fill="#173c45" stroke="#5eead4" stroke-width="2"/>
+  <g stroke="#83d9f3" stroke-width="1.6">
+    <path d="M711 234l148-80 150 80-149 82z" fill="#203755"/>
+    <path d="M711 234l149 82 149-82v10l-149 72-149-71z" fill="#1b2947"/>
+    <path d="M745 201l114-61 115 61-114 63z" fill="url(#face)"/>
+    <path d="M745 201l115 63 114-63v13l-114 62-115-63z" fill="#313f70"/>
+    <path d="M777 162l82-44 82 44-82 45z" fill="#505496"/>
+    <path d="M777 162l82 45 82-45v14l-82 45-82-45z" fill="#333d6a"/>
+    <path d="M807 115l52-29 52 29-52 29z" fill="#7163be" stroke="#d5c3ff"/>
+    <path d="M807 115l52 29 52-29v23l-52 29-52-29z" fill="#494382" stroke="#c1b1ff"/>
+    <path d="M859 144v23" fill="none" stroke="#c1b1ff"/>
   </g>
+  <g fill="#6cebd5"><circle cx="876" cy="240" r="3"/><circle cx="887" cy="234" r="3"/><circle cx="898" cy="228" r="3"/></g>
+  <g fill="none" stroke="#a49cff" stroke-width="1.5" opacity=".75">
+    <path d="M760 121l-32-18-40 22m255 4 35-19 47 24"/>
+    <rect x="669" y="119" width="21" height="14" rx="3" fill="#263b61"/>
+    <rect x="1024" y="130" width="21" height="14" rx="3" fill="#263b61"/>
+    <path d="M832 74l27-15 28 15-28 15z" fill="#344c77"/>
+  </g>
+</g>
 </svg>
