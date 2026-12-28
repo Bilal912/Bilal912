@@ -12,9 +12,13 @@
 
 ## About me
 
+<a href="https://bilal912.github.io/bilal-engineering-portfolio/"><img align="right" src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/bilal.webp" alt="Portrait of Bilal Tahir" width="156"></a>
+
 I'm **Bilal Tahir**, CTO at ERSTECH in Lahore. I started in Android development, moved into full-stack MERN engineering and project management, and now lead technical delivery for fintech systems.
 
 I work across the application and the infrastructure behind it. If a checkout fails, for example, I follow the request from the browser through Nginx and the API to the database or payment provider.
+
+<br clear="right">
 
 ### Two projects in detail
 
