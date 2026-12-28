@@ -1,53 +1,79 @@
 <div align="center">
 
-<img src="./assets/portfolio-header.svg" alt="Bilal Tahir — CTO, Backend Engineer and DevOps" width="100%">
+<img src="./assets/portfolio-header.svg" alt="Bilal Tahir — CTO, Backend, Cloud and DevOps" width="100%">
 
-**Technology leadership · Backend architecture · Cloud infrastructure**
+### Technology leadership · Backend architecture · Cloud infrastructure
 
-[Featured projects](#featured-projects) · [Technical toolkit](#technical-toolkit) · [How I work](#how-i-work)
+[Featured projects](#featured-projects) &nbsp;·&nbsp; [Technical toolkit](#technical-toolkit) &nbsp;·&nbsp; [Engineering focus](#engineering-focus)
 
 </div>
 
 ## About me
 
-I'm Bilal Tahir, a CTO and hands-on backend engineer. I work across Node.js applications, Linux infrastructure and cloud deployments, helping engineering teams deliver maintainable services.
+I'm **Bilal Tahir**, a CTO and hands-on backend engineer. I build Node.js applications, manage Linux and cloud infrastructure, and guide engineering teams through design, delivery and code review.
 
-My focus is on API design, reliable deployments, operational visibility and practical code review.
+I focus on maintainable APIs, reliable deployments and practical security controls.
 
 ## Featured projects
 
-| Project | What you'll find |
-|---|---|
-| [MERN Admin Dashboard](https://github.com/Bilal912/mern-admin-dashboard) | Responsive React and Express dashboard with MongoDB, role-based access, project management and audit history. |
-| [Node.js Task API](https://github.com/Bilal912/nodejs-production-api) | TypeScript REST API with MongoDB persistence, Redis rate limiting, bearer authentication, HTTP tests and a Docker Compose setup. |
-| [DevOps VPS Deployment](https://github.com/Bilal912/devops-vps-deployment) | Linux deployment example with Docker, Nginx, a PM2 alternative, GitHub Actions, health checks and a rollback script. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bilal912/mern-admin-dashboard"><img src="./assets/mern-card.svg" alt="MERN Admin Dashboard" width="100%"></a><br>
+      <strong><a href="https://github.com/Bilal912/mern-admin-dashboard">MERN Admin Dashboard</a></strong><br>
+      Responsive project management console with role-based access and audit history.<br>
+      <a href="https://github.com/Bilal912/mern-admin-dashboard/actions">CI runs</a> · React · Express · MongoDB
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bilal912/nodejs-production-api"><img src="./assets/api-card.svg" alt="Node.js Task API" width="100%"></a><br>
+      <strong><a href="https://github.com/Bilal912/nodejs-production-api">Node.js Task API</a></strong><br>
+      TypeScript REST API with validation, Redis rate limiting, MongoDB and HTTP tests.<br>
+      <a href="https://github.com/Bilal912/nodejs-production-api/actions">CI runs</a> · Node.js · Docker
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bilal912/devops-vps-deployment"><img src="./assets/vps-card.svg" alt="DevOps VPS Deployment" width="100%"></a><br>
+      <strong><a href="https://github.com/Bilal912/devops-vps-deployment">DevOps VPS Deployment</a></strong><br>
+      Linux deployment example with Nginx, PM2, health checks and rollback scripting.<br>
+      <a href="https://github.com/Bilal912/devops-vps-deployment/actions">CI runs</a> · Docker · GitHub Actions
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bilal912/gcp-private-infrastructure"><img src="./assets/gcp-card.svg" alt="GCP Private Infrastructure" width="100%"></a><br>
+      <strong><a href="https://github.com/Bilal912/gcp-private-infrastructure">GCP Private Infrastructure</a></strong><br>
+      Modular Terraform for a private VM, IAP access, Cloud NAT and CPU monitoring.<br>
+      <a href="https://github.com/Bilal912/gcp-private-infrastructure/actions">Terraform checks</a> · GCP · Terraform
+    </td>
+  </tr>
+</table>
 
-All three repositories include setup instructions and have passing GitHub Actions CI checks. The deployment example is designed for a VPS and has not been deployed to a live server as part of this portfolio.
+Each repository includes setup instructions and automated CI checks. The infrastructure examples are available for review and testing.
 
 ## Technical toolkit
 
-| Area | Tools and technologies |
+| Practice | Technologies |
 |---|---|
-| Backend | Node.js, Express, TypeScript, REST APIs, Laravel |
-| Frontend | React, Next.js |
-| Data | MongoDB, MySQL, Redis |
-| DevOps | Linux, Docker, Nginx, PM2, GitHub Actions |
-| Cloud | Google Cloud Platform, AWS, VPS infrastructure |
-| Earlier experience | Android development with Java |
+| **Backend** | Node.js · TypeScript · Express · REST APIs · Laravel |
+| **Frontend** | React · Next.js |
+| **Data** | MongoDB · Redis · MySQL |
+| **DevOps** | Linux · Docker · Nginx · PM2 · GitHub Actions |
+| **Cloud** | Google Cloud Platform · AWS · VPS · Terraform |
 
-## How I work
+## Engineering focus
 
-- **Backend engineering** — Design clear APIs, validate inputs and test important request flows.
-- **Infrastructure** — Configure reverse proxies, process management and repeatable deployment workflows.
-- **Reliability** — Use health checks, logs and rollback procedures to support operations.
-- **Engineering leadership** — Review code, guide technical decisions and support delivery across teams.
-
-## Current focus
-
-- Scalable backend architecture and secure API design
-- Infrastructure as code and cloud reliability
-- Observability and automated delivery
+- **Architecture** — Design clear API boundaries and maintainable services.
+- **Delivery** — Build repeatable deployment workflows with health checks and rollback procedures.
+- **Infrastructure** — Configure private networks, access controls and monitoring.
+- **Leadership** — Review code, guide technical decisions and support engineering teams.
 
 ## Explore and connect
 
-Browse the repositories above for implementation details and setup instructions. For project-specific technical questions, use the issues section of the relevant repository.
+Explore the project repositories for source code and setup guides. For technical questions, open an issue in the relevant repository.
+
+---
+
+<div align="center">
+
+**Bilal Tahir** · Backend Engineering & Cloud Infrastructure
+
+</div>
