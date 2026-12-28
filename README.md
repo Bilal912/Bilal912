@@ -18,10 +18,11 @@ My focus is on API design, reliable deployments, operational visibility and prac
 
 | Project | What you'll find |
 |---|---|
+| [MERN Admin Dashboard](https://github.com/Bilal912/mern-admin-dashboard) | Responsive React and Express dashboard with MongoDB, role-based access, project management and audit history. |
 | [Node.js Task API](https://github.com/Bilal912/nodejs-production-api) | TypeScript REST API with MongoDB persistence, Redis rate limiting, bearer authentication, HTTP tests and a Docker Compose setup. |
 | [DevOps VPS Deployment](https://github.com/Bilal912/devops-vps-deployment) | Linux deployment example with Docker, Nginx, a PM2 alternative, GitHub Actions, health checks and a rollback script. |
 
-Both repositories include setup instructions and have passing GitHub Actions CI checks. The deployment example is designed for a VPS and has not been deployed to a live server as part of this portfolio.
+All three repositories include setup instructions and have passing GitHub Actions CI checks. The deployment example is designed for a VPS and has not been deployed to a live server as part of this portfolio.
 
 ## Technical toolkit
 
