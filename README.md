@@ -1,16 +1,30 @@
-## Hi there 👋
+# Bilal Tahir
 
-<!--
-**Bilal912/Bilal912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CTO | Backend Engineer | DevOps & Cloud Infrastructure**
 
-Here are some ideas to get you started:
+I build backend applications and lead engineering work across application architecture, deployment, and production infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+- **Backend:** Node.js, Express, REST APIs, Laravel
+- **Frontend:** React, Next.js
+- **Databases:** MongoDB, MySQL, Redis
+- **DevOps:** Linux, Nginx, PM2, Docker, CI/CD
+- **Cloud:** Google Cloud Platform, AWS, VPS infrastructure
+
+## What I work on
+
+- Designing and maintaining backend services and APIs
+- Managing Linux servers and application deployments
+- Improving reliability, security, and delivery workflows
+- Reviewing code and supporting engineering teams
+
+## Current interests
+
+- Scalable backend architecture
+- Infrastructure as code and cloud reliability
+- Secure API design and observability
+
+## Connect
+
+Find my projects and contributions here on GitHub.
