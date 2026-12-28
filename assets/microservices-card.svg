@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" role="img" aria-labelledby="title"><title id="title">Cloud-Native Microservices Platform</title>
+<style>
+ @keyframes indicator { 0%,100% { opacity:1 } 50% { opacity:.3 } }
+ .indicator { animation:indicator 1.15s ease-in-out 3; }
+ @media (prefers-reduced-motion: reduce) { .indicator { animation:none; } }
+</style>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141d34"/><stop offset="1" stop-color="#513b9b"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#fff" stroke-opacity=".08" fill="none"/></pattern></defs>
 <rect width="600" height="190" rx="14" fill="url(#bg)"/><rect width="600" height="190" rx="14" fill="url(#grid)"/><path d="M0 0h8v190H0z" fill="#c4b5fd"/>
 <g font-family="Arial,Helvetica,sans-serif"><text x="25" y="42" fill="#c4b5fd" font-size="14" font-weight="700" letter-spacing="2">CLOUD NATIVE</text><text x="25" y="88" fill="#fff" font-size="24" font-weight="700">Microservices Platform</text><text x="25" y="122" fill="#e5ddff" font-size="15">Kubernetes · Node.js · Prometheus</text><rect x="25" y="149" width="57" height="3" rx="1.5" fill="#c4b5fd"/></g>
-<g fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M458 65l24-13 24 13v27l-24 14-24-14z M458 65l24 14 24-14 M482 79v27 M416 120l21-12 21 12v24l-21 12-21-12z M416 120l21 12 21-12 M437 132v24 M511 120l21-12 21 12v24l-21 12-21-12z M511 120l21 12 21-12 M532 132v24 M458 92l-21 16 M506 92l26 16"/></g></svg>
+<g fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M458 65l24-13 24 13v27l-24 14-24-14z M458 65l24 14 24-14 M482 79v27 M416 120l21-12 21 12v24l-21 12-21-12z M416 120l21 12 21-12 M437 132v24 M511 120l21-12 21 12v24l-21 12-21-12z M511 120l21 12 21-12 M532 132v24 M458 92l-21 16 M506 92l26 16"/></g><circle class="indicator" cx="562" cy="26" r="3" fill="#79e5de"/></svg>
