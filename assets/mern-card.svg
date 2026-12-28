@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" role="img" aria-labelledby="title"><title id="title">MERN Admin Dashboard</title>
+<style>
+ @keyframes indicator { 0%,100% { opacity:1 } 50% { opacity:.3 } }
+ .indicator { animation:indicator 1.15s ease-in-out 3; }
+ @media (prefers-reduced-motion: reduce) { .indicator { animation:none; } }
+</style>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141d34"/><stop offset="1" stop-color="#7355d7"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#fff" stroke-opacity=".08" fill="none"/></pattern></defs>
 <rect width="600" height="190" rx="14" fill="url(#bg)"/><rect width="600" height="190" rx="14" fill="url(#grid)"/>
 <path d="M0 0h8v190H0z" fill="#b58fff"/>
 <g font-family="Arial,Helvetica,sans-serif"><text x="25" y="42" fill="#b58fff" font-size="14" font-weight="700" letter-spacing="2">FULL STACK</text>
 <text x="25" y="88" fill="#fff" font-size="28" font-weight="700">MERN Admin Dashboard</text>
 <text x="25" y="122" fill="#dbe7fa" font-size="15">React · Express · MongoDB</text><rect x="25" y="149" width="57" height="3" rx="1.5" fill="#b58fff"/></g>
-<g fill="none" stroke="#b58fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity=".88"><rect x="365" y="42" width="170" height="99" rx="9"/><path d="M365 62h170M379 78h45v47h-45zM436 79h83M436 92h65M436 105h75"/><circle cx="378" cy="52" r="2"/><circle cx="387" cy="52" r="2"/></g></svg>
+<g fill="none" stroke="#b58fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity=".88"><rect x="365" y="42" width="170" height="99" rx="9"/><path d="M365 62h170M379 78h45v47h-45zM436 79h83M436 92h65M436 105h75"/><circle cx="378" cy="52" r="2"/><circle cx="387" cy="52" r="2"/></g><circle class="indicator" cx="562" cy="26" r="3" fill="#79e5de"/></svg>
