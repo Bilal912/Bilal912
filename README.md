@@ -19,6 +19,11 @@ I build backend applications and lead engineering work across application archit
 - Improving reliability, security, and delivery workflows
 - Reviewing code and supporting engineering teams
 
+## Featured projects
+
+- [Node.js Task API](https://github.com/Bilal912/nodejs-production-api) — TypeScript REST API with MongoDB, Redis rate limiting, tests and Docker.
+- [DevOps VPS Deployment](https://github.com/Bilal912/devops-vps-deployment) — Linux deployment example with Nginx, PM2, Docker and GitHub Actions.
+
 ## Current interests
 
 - Scalable backend architecture
