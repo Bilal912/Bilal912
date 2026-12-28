@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" role="img" aria-labelledby="title desc">
 <title id="title">Bilal Tahir — Technology Portfolio</title>
 <desc id="desc">A midnight blue engineering portfolio banner with an illustrated cloud infrastructure stack.</desc>
+<style>
+  @keyframes trace { from { stroke-dashoffset:100 } to { stroke-dashoffset:0 } }
+  @keyframes signal { 0%,100% { opacity:1 } 50% { opacity:.4 } }
+  .trace { stroke-dasharray:12 88; animation:trace 3.8s ease-out 1; }
+  .signal { animation:signal 1.25s ease-in-out 3; }
+  @media (prefers-reduced-motion: reduce) { .trace, .signal { animation:none; } }
+</style>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182e"/><stop offset=".55" stop-color="#202348"/><stop offset="1" stop-color="#14384b"/></linearGradient>
   <linearGradient id="glow" x2="1" y2="0"><stop stop-color="#ae8aff"/><stop offset=".55" stop-color="#62b7ff"/><stop offset="1" stop-color="#56e5cf"/></linearGradient>
@@ -14,7 +21,7 @@
 <path d="M0 294H540l130-76h430" fill="none" stroke="#95bcff" stroke-opacity=".16"/>
 <g font-family="Arial,Helvetica,sans-serif">
   <rect x="42" y="35" width="238" height="30" rx="15" fill="#ffffff" fill-opacity=".08" stroke="#aaa6ff" stroke-opacity=".42"/>
-  <circle cx="59" cy="50" r="4" fill="#66e5d0"/>
+  <circle class="signal" cx="59" cy="50" r="4" fill="#66e5d0"/>
   <text x="72" y="55" fill="#d9ddff" font-size="13" font-weight="700" letter-spacing="1.7">ENGINEERING PORTFOLIO</text>
   <text x="40" y="135" fill="#ffffff" font-size="62" font-weight="700" letter-spacing="-2">Bilal Tahir</text>
   <text x="44" y="174" fill="#c8d5f1" font-size="24" font-weight="600">CTO · Backend · Cloud &amp; DevOps</text>
@@ -46,4 +53,5 @@
     <path d="M832 74l27-15 28 15-28 15z" fill="#344c77"/>
   </g>
 </g>
+<path class="trace" pathLength="100" d="M688 125l40-22 32 18 M943 129l35-19 47 24 M711 234l149 82 149-82" fill="none" stroke="#70f5de" stroke-width="2" stroke-linecap="round"/>
 </svg>
