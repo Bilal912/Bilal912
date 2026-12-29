@@ -14,7 +14,7 @@
 
 <a href="https://bilal912.github.io/bilal-engineering-portfolio/"><img align="right" src="https://raw.githubusercontent.com/Bilal912/bilal-engineering-portfolio/main/public/bilal.webp" alt="Portrait of Bilal Tahir" width="156"></a>
 
-I'm **Bilal Tahir**, CTO at ERSTECH in Lahore. I started in Android development, moved into full-stack MERN engineering and project management, and now lead technical delivery for fintech systems.
+I'm **Bilal Tahir**, CTO at ERSTECH in Lahore. I started in Android development, moved into full-stack MERN engineering and project management, and now lead technical delivery for fintech systems. I lead approximately 20–30 people, including around 15 direct reports, and have overseen a cumulative portfolio of approximately 30–40 projects.
 
 I work across the application and the infrastructure behind it. If a checkout fails, for example, I follow the request from the browser through Nginx and the API to the database or payment provider.
 
@@ -180,11 +180,19 @@ For a larger engagement, [send me a brief on Upwork](https://www.upwork.com/free
 | 🚀 | **Deploy** | Configure Nginx and PM2, check service health and document rollback steps. |
 | 🤝 | **Lead** | Review code, track work in Trello and help developers resolve blockers. |
 
+## Earlier Android work
+
+- 📱 **Home Mall and J6 Stores** — Shopping applications.
+- 🛍️ **Zee Classified** — Online buying and selling marketplace.
+- 🚌 **GT Bus** — Bus reservations.
+- 🩺 **Doctor App** and **Book My Teacher** — Appointment and teacher booking.
+- 🎓 **Job Clover** — Final-year project connecting job seekers with employers.
+
 ## Career at ERSTECH
 
 | Period | Role | Focus |
 |---|---|---|
-| Aug 2024 – present | Chief Technology Officer | Fintech architecture, cloud operations and technical delivery |
+| Aug 2024 – present | Chief Technology Officer | Technical strategy, fintech architecture and delivery across 30–40 projects |
 | Dec 2023 – Aug 2024 | Project Manager | Coordinated four to five developers and managed LiftSplit delivery |
 | Feb 2022 – Nov 2023 | MERN Stack Developer | Built Express APIs, tested React integrations and deployed applications |
 | Nov 2019 – Feb 2022 | Intern → Android Developer | Joined full-time in February 2020 and started backend work in 2021 |
